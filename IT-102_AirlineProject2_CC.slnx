@@ -1,3 +1,9 @@
 <Solution>
-  <Project Path="IT-102_AirlineProject2_CC/IT-102_AirlineProject2_CC.vbproj" />
+  <Configurations>
+    <Platform Name="Any CPU" />
+    <Platform Name="x64" />
+  </Configurations>
+  <Project Path="IT-102_AirlineProject2_CC/IT-102_AirlineProject2_CC.vbproj" Id="aa45d5b8-e1f3-4c42-8048-d342b58a9cf4">
+    <Platform Solution="*|x64" Project="x64" />
+  </Project>
 </Solution>

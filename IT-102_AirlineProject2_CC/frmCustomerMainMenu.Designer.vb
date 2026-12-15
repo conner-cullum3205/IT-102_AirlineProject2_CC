@@ -25,12 +25,13 @@ Partial Class frmCustomerMainMenu
         Me.btnUpdateCustomer = New System.Windows.Forms.Button()
         Me.btnAddFlight = New System.Windows.Forms.Button()
         Me.btnShowFlights = New System.Windows.Forms.Button()
+        Me.btnExit = New System.Windows.Forms.Button()
         Me.SuspendLayout()
         '
         'btnUpdateCustomer
         '
         Me.btnUpdateCustomer.Font = New System.Drawing.Font("Microsoft Sans Serif", 9.0!, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
-        Me.btnUpdateCustomer.Location = New System.Drawing.Point(55, 41)
+        Me.btnUpdateCustomer.Location = New System.Drawing.Point(40, 41)
         Me.btnUpdateCustomer.Name = "btnUpdateCustomer"
         Me.btnUpdateCustomer.Size = New System.Drawing.Size(110, 56)
         Me.btnUpdateCustomer.TabIndex = 4
@@ -40,7 +41,7 @@ Partial Class frmCustomerMainMenu
         'btnAddFlight
         '
         Me.btnAddFlight.Font = New System.Drawing.Font("Microsoft Sans Serif", 9.0!, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
-        Me.btnAddFlight.Location = New System.Drawing.Point(55, 146)
+        Me.btnAddFlight.Location = New System.Drawing.Point(40, 146)
         Me.btnAddFlight.Name = "btnAddFlight"
         Me.btnAddFlight.Size = New System.Drawing.Size(110, 56)
         Me.btnAddFlight.TabIndex = 5
@@ -50,18 +51,29 @@ Partial Class frmCustomerMainMenu
         'btnShowFlights
         '
         Me.btnShowFlights.Font = New System.Drawing.Font("Microsoft Sans Serif", 9.0!, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
-        Me.btnShowFlights.Location = New System.Drawing.Point(55, 251)
+        Me.btnShowFlights.Location = New System.Drawing.Point(40, 251)
         Me.btnShowFlights.Name = "btnShowFlights"
         Me.btnShowFlights.Size = New System.Drawing.Size(110, 56)
         Me.btnShowFlights.TabIndex = 6
         Me.btnShowFlights.Text = "Show Flights"
         Me.btnShowFlights.UseVisualStyleBackColor = True
         '
+        'btnExit
+        '
+        Me.btnExit.Font = New System.Drawing.Font("Microsoft Sans Serif", 9.0!, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
+        Me.btnExit.Location = New System.Drawing.Point(202, 251)
+        Me.btnExit.Name = "btnExit"
+        Me.btnExit.Size = New System.Drawing.Size(110, 56)
+        Me.btnExit.TabIndex = 7
+        Me.btnExit.Text = "Exit"
+        Me.btnExit.UseVisualStyleBackColor = True
+        '
         'frmCustomerMainMenu
         '
         Me.AutoScaleDimensions = New System.Drawing.SizeF(8.0!, 16.0!)
         Me.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font
         Me.ClientSize = New System.Drawing.Size(360, 371)
+        Me.Controls.Add(Me.btnExit)
         Me.Controls.Add(Me.btnShowFlights)
         Me.Controls.Add(Me.btnAddFlight)
         Me.Controls.Add(Me.btnUpdateCustomer)
@@ -74,4 +86,5 @@ Partial Class frmCustomerMainMenu
     Friend WithEvents btnUpdateCustomer As Button
     Friend WithEvents btnAddFlight As Button
     Friend WithEvents btnShowFlights As Button
+    Friend WithEvents btnExit As Button
 End Class

@@ -24,8 +24,8 @@ Partial Class frmCustomerSelect
     Private Sub InitializeComponent()
         Me.btnNewCustomer = New System.Windows.Forms.Button()
         Me.cboPassengers = New System.Windows.Forms.ComboBox()
-        Me.btnSubmit = New System.Windows.Forms.Button()
         Me.btnExit = New System.Windows.Forms.Button()
+        Me.btnSubmit = New System.Windows.Forms.Button()
         Me.SuspendLayout()
         '
         'btnNewCustomer
@@ -46,16 +46,6 @@ Partial Class frmCustomerSelect
         Me.cboPassengers.Size = New System.Drawing.Size(180, 24)
         Me.cboPassengers.TabIndex = 2
         '
-        'btnSubmit
-        '
-        Me.btnSubmit.Font = New System.Drawing.Font("Microsoft Sans Serif", 9.0!, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
-        Me.btnSubmit.Location = New System.Drawing.Point(28, 81)
-        Me.btnSubmit.Name = "btnSubmit"
-        Me.btnSubmit.Size = New System.Drawing.Size(110, 56)
-        Me.btnSubmit.TabIndex = 3
-        Me.btnSubmit.Text = "Submit"
-        Me.btnSubmit.UseVisualStyleBackColor = True
-        '
         'btnExit
         '
         Me.btnExit.Font = New System.Drawing.Font("Microsoft Sans Serif", 9.0!, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
@@ -65,6 +55,16 @@ Partial Class frmCustomerSelect
         Me.btnExit.TabIndex = 4
         Me.btnExit.Text = "Exit"
         Me.btnExit.UseVisualStyleBackColor = True
+        '
+        'btnSubmit
+        '
+        Me.btnSubmit.Font = New System.Drawing.Font("Microsoft Sans Serif", 9.0!, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
+        Me.btnSubmit.Location = New System.Drawing.Point(28, 81)
+        Me.btnSubmit.Name = "btnSubmit"
+        Me.btnSubmit.Size = New System.Drawing.Size(110, 56)
+        Me.btnSubmit.TabIndex = 3
+        Me.btnSubmit.Text = "Submit"
+        Me.btnSubmit.UseVisualStyleBackColor = True
         '
         'frmCustomerSelect
         '
@@ -83,6 +83,6 @@ Partial Class frmCustomerSelect
 
     Friend WithEvents btnNewCustomer As Button
     Friend WithEvents cboPassengers As ComboBox
-    Friend WithEvents btnSubmit As Button
     Friend WithEvents btnExit As Button
+    Friend WithEvents btnSubmit As Button
 End Class

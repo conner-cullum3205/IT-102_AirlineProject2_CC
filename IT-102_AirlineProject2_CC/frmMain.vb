@@ -6,6 +6,8 @@
     End Sub
 
     Private Sub btnPilot_Click(sender As Object, e As EventArgs) Handles btnPilot.Click
+        Dim frmPilotSelect As New frmPilotSelect
+        frmPilotSelect.ShowDialog()
 
     End Sub
 

@@ -100,6 +100,12 @@
     <Compile Include="frmCustomerAdd.vb">
       <SubType>Form</SubType>
     </Compile>
+    <Compile Include="frmCustomerAddFlight.Designer.vb">
+      <DependentUpon>frmCustomerAddFlight.vb</DependentUpon>
+    </Compile>
+    <Compile Include="frmCustomerAddFlight.vb">
+      <SubType>Form</SubType>
+    </Compile>
     <Compile Include="frmCustomerMainMenu.Designer.vb">
       <DependentUpon>frmCustomerMainMenu.vb</DependentUpon>
     </Compile>
@@ -110,6 +116,12 @@
       <DependentUpon>frmCustomerSelect.vb</DependentUpon>
     </Compile>
     <Compile Include="frmCustomerSelect.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmCustomerShowFlights.Designer.vb">
+      <DependentUpon>frmCustomerShowFlights.vb</DependentUpon>
+    </Compile>
+    <Compile Include="frmCustomerShowFlights.vb">
       <SubType>Form</SubType>
     </Compile>
     <Compile Include="frmCustomerUpdate.Designer.vb">
@@ -123,6 +135,12 @@
     </Compile>
     <Compile Include="frmMain.Designer.vb">
       <DependentUpon>frmMain.vb</DependentUpon>
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmPilotSelect.Designer.vb">
+      <DependentUpon>frmPilotSelect.vb</DependentUpon>
+    </Compile>
+    <Compile Include="frmPilotSelect.vb">
       <SubType>Form</SubType>
     </Compile>
     <Compile Include="modShared.vb" />
@@ -147,17 +165,26 @@
     <EmbeddedResource Include="frmCustomerAdd.resx">
       <DependentUpon>frmCustomerAdd.vb</DependentUpon>
     </EmbeddedResource>
+    <EmbeddedResource Include="frmCustomerAddFlight.resx">
+      <DependentUpon>frmCustomerAddFlight.vb</DependentUpon>
+    </EmbeddedResource>
     <EmbeddedResource Include="frmCustomerMainMenu.resx">
       <DependentUpon>frmCustomerMainMenu.vb</DependentUpon>
     </EmbeddedResource>
     <EmbeddedResource Include="frmCustomerSelect.resx">
       <DependentUpon>frmCustomerSelect.vb</DependentUpon>
     </EmbeddedResource>
+    <EmbeddedResource Include="frmCustomerShowFlights.resx">
+      <DependentUpon>frmCustomerShowFlights.vb</DependentUpon>
+    </EmbeddedResource>
     <EmbeddedResource Include="frmCustomerUpdate.resx">
       <DependentUpon>frmCustomerUpdate.vb</DependentUpon>
     </EmbeddedResource>
     <EmbeddedResource Include="frmMain.resx">
       <DependentUpon>frmMain.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frmPilotSelect.resx">
+      <DependentUpon>frmPilotSelect.vb</DependentUpon>
     </EmbeddedResource>
     <EmbeddedResource Include="My Project\Resources.resx">
       <Generator>VbMyResourcesResXFileCodeGenerator</Generator>

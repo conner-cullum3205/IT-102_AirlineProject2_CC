@@ -22,9 +22,53 @@ Partial Class frmPilotShowFlights
     'Do not modify it using the code editor.
     <System.Diagnostics.DebuggerStepThrough()> _
     Private Sub InitializeComponent()
-        components = New System.ComponentModel.Container
+        Me.btnExit = New System.Windows.Forms.Button()
+        Me.lblPilotTotalMilesFlown = New System.Windows.Forms.Label()
+        Me.lstFlights = New System.Windows.Forms.ListBox()
+        Me.SuspendLayout()
+        '
+        'btnExit
+        '
+        Me.btnExit.Font = New System.Drawing.Font("Microsoft Sans Serif", 9.0!, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
+        Me.btnExit.Location = New System.Drawing.Point(396, 250)
+        Me.btnExit.Name = "btnExit"
+        Me.btnExit.Size = New System.Drawing.Size(110, 56)
+        Me.btnExit.TabIndex = 59
+        Me.btnExit.Text = "Exit"
+        Me.btnExit.UseVisualStyleBackColor = True
+        '
+        'lblPilotTotalMilesFlown
+        '
+        Me.lblPilotTotalMilesFlown.BorderStyle = System.Windows.Forms.BorderStyle.Fixed3D
+        Me.lblPilotTotalMilesFlown.Location = New System.Drawing.Point(66, 229)
+        Me.lblPilotTotalMilesFlown.Name = "lblPilotTotalMilesFlown"
+        Me.lblPilotTotalMilesFlown.Size = New System.Drawing.Size(203, 77)
+        Me.lblPilotTotalMilesFlown.TabIndex = 58
+        '
+        'lstFlights
+        '
+        Me.lstFlights.FormattingEnabled = True
+        Me.lstFlights.ItemHeight = 16
+        Me.lstFlights.Location = New System.Drawing.Point(66, 50)
+        Me.lstFlights.Name = "lstFlights"
+        Me.lstFlights.Size = New System.Drawing.Size(440, 164)
+        Me.lstFlights.TabIndex = 57
+        '
+        'frmPilotShowFlights
+        '
+        Me.AutoScaleDimensions = New System.Drawing.SizeF(8.0!, 16.0!)
         Me.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font
         Me.ClientSize = New System.Drawing.Size(800, 450)
+        Me.Controls.Add(Me.btnExit)
+        Me.Controls.Add(Me.lblPilotTotalMilesFlown)
+        Me.Controls.Add(Me.lstFlights)
+        Me.Name = "frmPilotShowFlights"
         Me.Text = "frmPilotShowFlights"
+        Me.ResumeLayout(False)
+
     End Sub
+
+    Friend WithEvents btnExit As Button
+    Friend WithEvents lblPilotTotalMilesFlown As Label
+    Friend WithEvents lstFlights As ListBox
 End Class

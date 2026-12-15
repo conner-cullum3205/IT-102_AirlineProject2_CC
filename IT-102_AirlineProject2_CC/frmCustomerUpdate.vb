@@ -28,20 +28,20 @@ Public Class frmCustomerUpdate
         Using conn As New SQLiteConnection(connectionString)
             conn.Open()
             Dim strPassengerQuery As String =
-                $"SELECT intPassengerID, strFirstName, strLastName, strAddress, strCity, intStateID, strZip, strPhoneNumber, strEmail
+                $"SELECT strFirstName, strLastName, strAddress, strCity, intStateID, strZip, strPhoneNumber, strEmail
                 FROM TPassengers
-                WHERE intPassengerID = {intCustomerID}"
+                WHERE intPassengerID = {intCustomerID};"
             Using command As New SQLiteCommand(strPassengerQuery, conn)
                 Using reader As SQLiteDataReader = command.ExecuteReader()
                     reader.Read()
-                    txtFirstName.Text = reader.GetString(1)
-                    txtLastName.Text = reader.GetString(2)
-                    txtAddress.Text = reader.GetString(3)
-                    txtCity.Text = reader.GetString(4)
-                    cboState.SelectedValue = reader.GetInt32(5)
-                    txtZipCode.Text = reader.GetString(6)
-                    txtPhoneNumber.Text = reader.GetString(7)
-                    txtEmail.Text = reader.GetString(8)
+                    txtFirstName.Text = reader.GetString(0)
+                    txtLastName.Text = reader.GetString(1)
+                    txtAddress.Text = reader.GetString(2)
+                    txtCity.Text = reader.GetString(3)
+                    cboState.SelectedValue = reader.GetInt32(4)
+                    txtZipCode.Text = reader.GetString(5)
+                    txtPhoneNumber.Text = reader.GetString(6)
+                    txtEmail.Text = reader.GetString(7)
 
                 End Using
             End Using
@@ -57,7 +57,6 @@ Public Class frmCustomerUpdate
         Dim strZipCode As String
         Dim strPhoneNumber As String
         Dim strEmail As String
-        Dim intPassengerID As Integer
 
         intStateID = cboState.SelectedValue
         strFirstName = txtFirstName.Text
@@ -67,7 +66,6 @@ Public Class frmCustomerUpdate
         strZipCode = txtZipCode.Text
         strPhoneNumber = txtPhoneNumber.Text
         strEmail = txtEmail.Text
-        intPassengerID = intCustomerID
 
         Dim strUpdateQuery As String =
             $"UPDATE TPassengers
@@ -79,9 +77,7 @@ Public Class frmCustomerUpdate
                 strZip = '{strZipCode}',
                 strPhoneNumber = '{strPhoneNumber}',
                 strEmail = '{strEmail}'
-            WHERE intPassengerID = {intPassengerID}"
-
-        MessageBox.Show("Passenger information updated successfully.")
+            WHERE intPassengerID = {intCustomerID};"
 
         Using conn As New SQLiteConnection(connectionString)
             conn.Open()
@@ -90,6 +86,9 @@ Public Class frmCustomerUpdate
 
             End Using
         End Using
+
+        MessageBox.Show("Passenger information updated successfully.")
+
     End Sub
 
     Private Sub btnExit_Click(sender As Object, e As EventArgs) Handles btnExit.Click

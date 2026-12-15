@@ -207,6 +207,12 @@
     <EmbeddedResource Include="frmPilotSelect.resx">
       <DependentUpon>frmPilotSelect.vb</DependentUpon>
     </EmbeddedResource>
+    <EmbeddedResource Include="frmPilotShowFlights.resx">
+      <DependentUpon>frmPilotShowFlights.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frmPilotUpdate.resx">
+      <DependentUpon>frmPilotUpdate.vb</DependentUpon>
+    </EmbeddedResource>
     <EmbeddedResource Include="My Project\Resources.resx">
       <Generator>VbMyResourcesResXFileCodeGenerator</Generator>
       <LastGenOutput>Resources.Designer.vb</LastGenOutput>

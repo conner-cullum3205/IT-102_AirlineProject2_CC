@@ -3,7 +3,7 @@
     Public Sub New(ByVal intReceivedValue As Integer)
         InitializeComponent()
         intPilotID = intReceivedValue
-        Console.WriteLine("Received value: " & intPilotID)
+        'Console.WriteLine("Received value: " & intPilotID)
 
     End Sub
 

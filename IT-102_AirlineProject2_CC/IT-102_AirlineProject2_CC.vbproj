@@ -137,10 +137,28 @@
       <DependentUpon>frmMain.vb</DependentUpon>
       <SubType>Form</SubType>
     </Compile>
+    <Compile Include="frmPilotMainMenu.Designer.vb">
+      <DependentUpon>frmPilotMainMenu.vb</DependentUpon>
+    </Compile>
+    <Compile Include="frmPilotMainMenu.vb">
+      <SubType>Form</SubType>
+    </Compile>
     <Compile Include="frmPilotSelect.Designer.vb">
       <DependentUpon>frmPilotSelect.vb</DependentUpon>
     </Compile>
     <Compile Include="frmPilotSelect.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmPilotShowFlights.Designer.vb">
+      <DependentUpon>frmPilotShowFlights.vb</DependentUpon>
+    </Compile>
+    <Compile Include="frmPilotShowFlights.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmPilotUpdate.Designer.vb">
+      <DependentUpon>frmPilotUpdate.vb</DependentUpon>
+    </Compile>
+    <Compile Include="frmPilotUpdate.vb">
       <SubType>Form</SubType>
     </Compile>
     <Compile Include="modShared.vb" />
@@ -182,6 +200,9 @@
     </EmbeddedResource>
     <EmbeddedResource Include="frmMain.resx">
       <DependentUpon>frmMain.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frmPilotMainMenu.resx">
+      <DependentUpon>frmPilotMainMenu.vb</DependentUpon>
     </EmbeddedResource>
     <EmbeddedResource Include="frmPilotSelect.resx">
       <DependentUpon>frmPilotSelect.vb</DependentUpon>

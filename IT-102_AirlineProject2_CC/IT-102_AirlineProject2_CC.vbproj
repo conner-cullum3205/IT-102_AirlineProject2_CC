@@ -161,6 +161,12 @@
       <DependentUpon>frmMain.vb</DependentUpon>
       <SubType>Form</SubType>
     </Compile>
+    <Compile Include="frmOverallStatistics.Designer.vb">
+      <DependentUpon>frmOverallStatistics.vb</DependentUpon>
+    </Compile>
+    <Compile Include="frmOverallStatistics.vb">
+      <SubType>Form</SubType>
+    </Compile>
     <Compile Include="frmPilotMainMenu.Designer.vb">
       <DependentUpon>frmPilotMainMenu.vb</DependentUpon>
     </Compile>
@@ -236,6 +242,9 @@
     </EmbeddedResource>
     <EmbeddedResource Include="frmMain.resx">
       <DependentUpon>frmMain.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frmOverallStatistics.resx">
+      <DependentUpon>frmOverallStatistics.vb</DependentUpon>
     </EmbeddedResource>
     <EmbeddedResource Include="frmPilotMainMenu.resx">
       <DependentUpon>frmPilotMainMenu.vb</DependentUpon>

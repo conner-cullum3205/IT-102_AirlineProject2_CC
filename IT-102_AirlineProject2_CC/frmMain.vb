@@ -12,8 +12,8 @@
     End Sub
 
     Private Sub btnAttendant_Click(sender As Object, e As EventArgs) Handles btnAttendant.Click
-        Dim AttendantSelect As New frmAttendantSelect
-        AttendantSelect.ShowDialog()
+        Dim frmAttendantSelect As New frmAttendantSelect
+        frmAttendantSelect.ShowDialog()
 
     End Sub
 
@@ -22,6 +22,8 @@
     End Sub
 
     Private Sub btnStatistics_Click(sender As Object, e As EventArgs) Handles btnStatistics.Click
+        Dim frmOverallStatistics As New frmOverallStatistics
+        frmOverallStatistics.ShowDialog()
 
     End Sub
 

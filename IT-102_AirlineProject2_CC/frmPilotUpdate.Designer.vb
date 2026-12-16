@@ -22,7 +22,7 @@ Partial Class frmPilotUpdate
     'Do not modify it using the code editor.
     <System.Diagnostics.DebuggerStepThrough()> _
     Private Sub InitializeComponent()
-        Me.Button1 = New System.Windows.Forms.Button()
+        Me.btnExit = New System.Windows.Forms.Button()
         Me.btnSubmit = New System.Windows.Forms.Button()
         Me.Label7 = New System.Windows.Forms.Label()
         Me.Label6 = New System.Windows.Forms.Label()
@@ -40,14 +40,14 @@ Partial Class frmPilotUpdate
         Me.txtFirstName = New System.Windows.Forms.TextBox()
         Me.SuspendLayout()
         '
-        'Button1
+        'btnExit
         '
-        Me.Button1.Location = New System.Drawing.Point(381, 270)
-        Me.Button1.Name = "Button1"
-        Me.Button1.Size = New System.Drawing.Size(138, 42)
-        Me.Button1.TabIndex = 55
-        Me.Button1.Text = "Exit"
-        Me.Button1.UseVisualStyleBackColor = True
+        Me.btnExit.Location = New System.Drawing.Point(381, 270)
+        Me.btnExit.Name = "btnExit"
+        Me.btnExit.Size = New System.Drawing.Size(138, 42)
+        Me.btnExit.TabIndex = 55
+        Me.btnExit.Text = "Exit"
+        Me.btnExit.UseVisualStyleBackColor = True
         '
         'btnSubmit
         '
@@ -190,7 +190,7 @@ Partial Class frmPilotUpdate
         Me.Controls.Add(Me.Label3)
         Me.Controls.Add(Me.Label2)
         Me.Controls.Add(Me.Label1)
-        Me.Controls.Add(Me.Button1)
+        Me.Controls.Add(Me.btnExit)
         Me.Controls.Add(Me.btnSubmit)
         Me.Name = "frmPilotUpdate"
         Me.Text = "frmPilotUpdate"
@@ -199,7 +199,7 @@ Partial Class frmPilotUpdate
 
     End Sub
 
-    Friend WithEvents Button1 As Button
+    Friend WithEvents btnExit As Button
     Friend WithEvents btnSubmit As Button
     Friend WithEvents Label7 As Label
     Friend WithEvents Label6 As Label

@@ -94,6 +94,30 @@
     <Import Include="System.Threading.Tasks" />
   </ItemGroup>
   <ItemGroup>
+    <Compile Include="frmAttendantMainMenu.Designer.vb">
+      <DependentUpon>frmAttendantMainMenu.vb</DependentUpon>
+    </Compile>
+    <Compile Include="frmAttendantMainMenu.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmAttendantSelect.Designer.vb">
+      <DependentUpon>frmAttendantSelect.vb</DependentUpon>
+    </Compile>
+    <Compile Include="frmAttendantSelect.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmAttendantShowFlights.Designer.vb">
+      <DependentUpon>frmAttendantShowFlights.vb</DependentUpon>
+    </Compile>
+    <Compile Include="frmAttendantShowFlights.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmAttendantUpdate.Designer.vb">
+      <DependentUpon>frmAttendantUpdate.vb</DependentUpon>
+    </Compile>
+    <Compile Include="frmAttendantUpdate.vb">
+      <SubType>Form</SubType>
+    </Compile>
     <Compile Include="frmCustomerAdd.Designer.vb">
       <DependentUpon>frmCustomerAdd.vb</DependentUpon>
     </Compile>
@@ -180,6 +204,18 @@
     </Compile>
   </ItemGroup>
   <ItemGroup>
+    <EmbeddedResource Include="frmAttendantMainMenu.resx">
+      <DependentUpon>frmAttendantMainMenu.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frmAttendantSelect.resx">
+      <DependentUpon>frmAttendantSelect.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frmAttendantShowFlights.resx">
+      <DependentUpon>frmAttendantShowFlights.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frmAttendantUpdate.resx">
+      <DependentUpon>frmAttendantUpdate.vb</DependentUpon>
+    </EmbeddedResource>
     <EmbeddedResource Include="frmCustomerAdd.resx">
       <DependentUpon>frmCustomerAdd.vb</DependentUpon>
     </EmbeddedResource>

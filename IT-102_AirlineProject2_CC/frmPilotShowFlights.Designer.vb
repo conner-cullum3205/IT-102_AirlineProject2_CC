@@ -30,7 +30,7 @@ Partial Class frmPilotShowFlights
         'btnExit
         '
         Me.btnExit.Font = New System.Drawing.Font("Microsoft Sans Serif", 9.0!, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
-        Me.btnExit.Location = New System.Drawing.Point(396, 250)
+        Me.btnExit.Location = New System.Drawing.Point(369, 242)
         Me.btnExit.Name = "btnExit"
         Me.btnExit.Size = New System.Drawing.Size(110, 56)
         Me.btnExit.TabIndex = 59
@@ -40,7 +40,7 @@ Partial Class frmPilotShowFlights
         'lblPilotTotalMilesFlown
         '
         Me.lblPilotTotalMilesFlown.BorderStyle = System.Windows.Forms.BorderStyle.Fixed3D
-        Me.lblPilotTotalMilesFlown.Location = New System.Drawing.Point(66, 229)
+        Me.lblPilotTotalMilesFlown.Location = New System.Drawing.Point(39, 221)
         Me.lblPilotTotalMilesFlown.Name = "lblPilotTotalMilesFlown"
         Me.lblPilotTotalMilesFlown.Size = New System.Drawing.Size(203, 77)
         Me.lblPilotTotalMilesFlown.TabIndex = 58
@@ -49,7 +49,7 @@ Partial Class frmPilotShowFlights
         '
         Me.lstFlights.FormattingEnabled = True
         Me.lstFlights.ItemHeight = 16
-        Me.lstFlights.Location = New System.Drawing.Point(66, 50)
+        Me.lstFlights.Location = New System.Drawing.Point(39, 42)
         Me.lstFlights.Name = "lstFlights"
         Me.lstFlights.Size = New System.Drawing.Size(440, 164)
         Me.lstFlights.TabIndex = 57
@@ -58,7 +58,7 @@ Partial Class frmPilotShowFlights
         '
         Me.AutoScaleDimensions = New System.Drawing.SizeF(8.0!, 16.0!)
         Me.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font
-        Me.ClientSize = New System.Drawing.Size(800, 450)
+        Me.ClientSize = New System.Drawing.Size(541, 351)
         Me.Controls.Add(Me.btnExit)
         Me.Controls.Add(Me.lblPilotTotalMilesFlown)
         Me.Controls.Add(Me.lstFlights)

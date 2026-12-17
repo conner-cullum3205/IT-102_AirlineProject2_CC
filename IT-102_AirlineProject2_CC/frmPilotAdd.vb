@@ -1,22 +1,19 @@
-﻿Imports System.Data.SQLite
+Imports System.Data.SQLite
 
 Public Class frmPilotAdd
     Private Sub frmPilotAdd_Load(sender As Object, e As EventArgs) Handles MyBase.Load
-        Using conn As New SQLiteConnection(connectionString)
-            conn.Open()
-            Dim strPilotRoleQuery As String = "
+        Dim strPilotRoleQuery As String = "
             SELECT intPilotRoleID, strPilotRole
             FROM TPilotRoles;"
-            Using command As New SQLiteCommand(strPilotRoleQuery, conn)
-                Dim adapter As New SQLiteDataAdapter(command)
-                Dim dataTable As New DataTable()
-                adapter.Fill(dataTable)
+        Using command As New SQLiteCommand(strPilotRoleQuery, conn)
+            Dim adapter As New SQLiteDataAdapter(command)
+            Dim dataTable As New DataTable()
+            adapter.Fill(dataTable)
 
-                cboPilotRole.DataSource = dataTable
-                cboPilotRole.DisplayMember = "strPilotRole"
-                cboPilotRole.ValueMember = "intPilotRoleID"
+            cboPilotRole.DataSource = dataTable
+            cboPilotRole.DisplayMember = "strPilotRole"
+            cboPilotRole.ValueMember = "intPilotRoleID"
 
-            End Using
         End Using
     End Sub
 
@@ -33,25 +30,22 @@ Public Class frmPilotAdd
         If strFirstName = "" Or strLastName = "" Or strEmployeeID = "" Or dtmDateOfHire = "" Or dtmDateOfTermination = "" Or dtmDateOfLicense = "" Then
             MessageBox.Show("Please fill out all fields.")
         Else
-            Using conn As New SQLiteConnection(connectionString)
-                conn.Open()
-                Dim strPrimaryKeyQuery As String = "SELECT MAX(intPilotID) + 1 FROM TPilots;"
-                Using command As New SQLiteCommand(strPrimaryKeyQuery, conn)
-                    Using reader As SQLiteDataReader = command.ExecuteReader()
-                        reader.Read()
-                        intNextPrimaryKey = reader.GetInt32(0)
-                    End Using
+            Dim strPrimaryKeyQuery As String = "SELECT MAX(intPilotID) + 1 FROM TPilots;"
+            Using command As New SQLiteCommand(strPrimaryKeyQuery, conn)
+                Using reader As SQLiteDataReader = command.ExecuteReader()
+                    reader.Read()
+                    intNextPrimaryKey = reader.GetInt32(0)
                 End Using
+            End Using
 
-                Dim strInsertQuery As String =
+            Dim strInsertQuery As String =
                 $"INSERT INTO TPilots VALUES
                 ({intNextPrimaryKey}, '{strFirstName}', '{strLastName}', 
                 '{strEmployeeID}', '{dtmDateOfHire}', {dtmDateOfTermination}, '{dtmDateOfLicense}', 
                 {intPilotRoleID});"
-                Using command As New SQLiteCommand(strInsertQuery, conn)
-                    command.ExecuteNonQuery()
+            Using command As New SQLiteCommand(strInsertQuery, conn)
+                command.ExecuteNonQuery()
 
-                End Using
             End Using
 
             MessageBox.Show("Pilot added successfully.")

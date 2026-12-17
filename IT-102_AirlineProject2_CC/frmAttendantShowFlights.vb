@@ -1,4 +1,4 @@
-﻿Imports System.Data.SQLite
+Imports System.Data.SQLite
 
 Public Class frmAttendantShowFlights
     Dim intAttendantID As Integer
@@ -35,29 +35,26 @@ Public Class frmAttendantShowFlights
         'Console.WriteLine(strFlightQuery)
         'Console.WriteLine(intMilesFlownQuery)
 
-        Using conn As New SQLiteConnection(connectionString)
-            conn.Open()
-            Using command As New SQLiteCommand(strFlightQuery, conn)
-                Using reader As SQLiteDataReader = command.ExecuteReader()
-                    While reader.Read()
-                        Dim strFlightNumber As String = reader.GetString(0)
-                        Dim dtmFlightDate As String = reader.GetDateTime(1).ToShortDateString()
-                        Dim dtmTimeOfDeparture As String = reader.GetDateTime(2).ToShortTimeString()
-                        Dim dtmTimeOfLanding As String = reader.GetDateTime(3).ToShortTimeString()
-                        lstFlights.Items.Add(strFlightNumber & " - " & dtmFlightDate & " - " & dtmTimeOfDeparture & " - " & dtmTimeOfLanding)
+        Using command As New SQLiteCommand(strFlightQuery, conn)
+            Using reader As SQLiteDataReader = command.ExecuteReader()
+                While reader.Read()
+                    Dim strFlightNumber As String = reader.GetString(0)
+                    Dim dtmFlightDate As String = reader.GetDateTime(1).ToShortDateString()
+                    Dim dtmTimeOfDeparture As String = reader.GetDateTime(2).ToShortTimeString()
+                    Dim dtmTimeOfLanding As String = reader.GetDateTime(3).ToShortTimeString()
+                    lstFlights.Items.Add(strFlightNumber & " - " & dtmFlightDate & " - " & dtmTimeOfDeparture & " - " & dtmTimeOfLanding)
 
-                    End While
-                End Using
+                End While
             End Using
-            Using command As New SQLiteCommand(intMilesFlownQuery, conn)
-                Dim intMilesFlown As Object = command.ExecuteScalar()
-                If intMilesFlown IsNot DBNull.Value Then
-                    lblAttendantTotalMilesFlown.Text = "Total Miles Flown: " & intMilesFlown.ToString()
-                Else
-                    lblAttendantTotalMilesFlown.Text = "Total Miles Flown: 0"
+        End Using
+        Using command As New SQLiteCommand(intMilesFlownQuery, conn)
+            Dim intMilesFlown As Object = command.ExecuteScalar()
+            If intMilesFlown IsNot DBNull.Value Then
+                lblAttendantTotalMilesFlown.Text = "Total Miles Flown: " & intMilesFlown.ToString()
+            Else
+                lblAttendantTotalMilesFlown.Text = "Total Miles Flown: 0"
 
-                End If
-            End Using
+            End If
         End Using
     End Sub
 

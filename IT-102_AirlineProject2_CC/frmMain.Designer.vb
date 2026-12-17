@@ -36,7 +36,7 @@ Partial Class frmMain
         Me.btnCustomer.Font = New System.Drawing.Font("Microsoft Sans Serif", 9.0!, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
         Me.btnCustomer.Location = New System.Drawing.Point(63, 131)
         Me.btnCustomer.Name = "btnCustomer"
-        Me.btnCustomer.Size = New System.Drawing.Size(110, 56)
+        Me.btnCustomer.Size = New System.Drawing.Size(145, 56)
         Me.btnCustomer.TabIndex = 0
         Me.btnCustomer.Text = "Customer"
         Me.btnCustomer.UseVisualStyleBackColor = True
@@ -46,7 +46,7 @@ Partial Class frmMain
         Me.btnPilot.Font = New System.Drawing.Font("Microsoft Sans Serif", 9.0!, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
         Me.btnPilot.Location = New System.Drawing.Point(246, 131)
         Me.btnPilot.Name = "btnPilot"
-        Me.btnPilot.Size = New System.Drawing.Size(110, 56)
+        Me.btnPilot.Size = New System.Drawing.Size(145, 56)
         Me.btnPilot.TabIndex = 1
         Me.btnPilot.Text = "Pilot"
         Me.btnPilot.UseVisualStyleBackColor = True
@@ -56,7 +56,7 @@ Partial Class frmMain
         Me.btnAttendant.Font = New System.Drawing.Font("Microsoft Sans Serif", 9.0!, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
         Me.btnAttendant.Location = New System.Drawing.Point(63, 213)
         Me.btnAttendant.Name = "btnAttendant"
-        Me.btnAttendant.Size = New System.Drawing.Size(110, 56)
+        Me.btnAttendant.Size = New System.Drawing.Size(145, 56)
         Me.btnAttendant.TabIndex = 2
         Me.btnAttendant.Text = "Attendant"
         Me.btnAttendant.UseVisualStyleBackColor = True
@@ -66,7 +66,7 @@ Partial Class frmMain
         Me.btnAdministration.Font = New System.Drawing.Font("Microsoft Sans Serif", 9.0!)
         Me.btnAdministration.Location = New System.Drawing.Point(246, 213)
         Me.btnAdministration.Name = "btnAdministration"
-        Me.btnAdministration.Size = New System.Drawing.Size(110, 56)
+        Me.btnAdministration.Size = New System.Drawing.Size(145, 56)
         Me.btnAdministration.TabIndex = 3
         Me.btnAdministration.Text = "Administration"
         Me.btnAdministration.UseVisualStyleBackColor = True
@@ -76,7 +76,7 @@ Partial Class frmMain
         Me.btnStatistics.Font = New System.Drawing.Font("Microsoft Sans Serif", 9.0!)
         Me.btnStatistics.Location = New System.Drawing.Point(63, 295)
         Me.btnStatistics.Name = "btnStatistics"
-        Me.btnStatistics.Size = New System.Drawing.Size(110, 56)
+        Me.btnStatistics.Size = New System.Drawing.Size(145, 56)
         Me.btnStatistics.TabIndex = 4
         Me.btnStatistics.Text = "Statistics"
         Me.btnStatistics.UseVisualStyleBackColor = True
@@ -96,7 +96,7 @@ Partial Class frmMain
         Me.btnExit.Font = New System.Drawing.Font("Microsoft Sans Serif", 9.0!)
         Me.btnExit.Location = New System.Drawing.Point(246, 295)
         Me.btnExit.Name = "btnExit"
-        Me.btnExit.Size = New System.Drawing.Size(110, 56)
+        Me.btnExit.Size = New System.Drawing.Size(145, 56)
         Me.btnExit.TabIndex = 6
         Me.btnExit.Text = "Exit"
         Me.btnExit.UseVisualStyleBackColor = True

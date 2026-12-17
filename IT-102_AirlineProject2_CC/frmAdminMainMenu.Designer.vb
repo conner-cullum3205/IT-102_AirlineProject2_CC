@@ -31,7 +31,7 @@ Partial Class frmAdminMainMenu
         '
         Me.btnManagePilots.Location = New System.Drawing.Point(53, 49)
         Me.btnManagePilots.Name = "btnManagePilots"
-        Me.btnManagePilots.Size = New System.Drawing.Size(91, 41)
+        Me.btnManagePilots.Size = New System.Drawing.Size(111, 60)
         Me.btnManagePilots.TabIndex = 0
         Me.btnManagePilots.Text = "Manage Pilots"
         Me.btnManagePilots.UseVisualStyleBackColor = True
@@ -40,16 +40,16 @@ Partial Class frmAdminMainMenu
         '
         Me.btnManageAttendants.Location = New System.Drawing.Point(186, 49)
         Me.btnManageAttendants.Name = "btnManageAttendants"
-        Me.btnManageAttendants.Size = New System.Drawing.Size(91, 41)
+        Me.btnManageAttendants.Size = New System.Drawing.Size(111, 60)
         Me.btnManageAttendants.TabIndex = 1
         Me.btnManageAttendants.Text = "Manage Attendants"
         Me.btnManageAttendants.UseVisualStyleBackColor = True
         '
         'btnExit
         '
-        Me.btnExit.Location = New System.Drawing.Point(186, 146)
+        Me.btnExit.Location = New System.Drawing.Point(186, 148)
         Me.btnExit.Name = "btnExit"
-        Me.btnExit.Size = New System.Drawing.Size(91, 41)
+        Me.btnExit.Size = New System.Drawing.Size(111, 56)
         Me.btnExit.TabIndex = 2
         Me.btnExit.Text = "Exit"
         Me.btnExit.UseVisualStyleBackColor = True

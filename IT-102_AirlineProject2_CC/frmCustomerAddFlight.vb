@@ -1,4 +1,4 @@
-﻿Imports System.Data.SQLite
+Imports System.Data.SQLite
 
 Public Class frmCustomerAddFlight
     Dim intCustomerID As Integer
@@ -9,21 +9,18 @@ Public Class frmCustomerAddFlight
     End Sub
 
     Private Sub frmCustomerAddFlight_Load(sender As Object, e As EventArgs) Handles MyBase.Load
-        Using conn As New SQLiteConnection(connectionString)
-            conn.Open()
-            Dim strQuery As String =
+        Dim strQuery As String =
             "SELECT intFlightID, strFlightNumber
             FROM TFlights;"
-            Using command As New SQLiteCommand(strQuery, conn)
-                Dim adapter As New SQLiteDataAdapter(command)
-                Dim dataTable As New DataTable()
-                adapter.Fill(dataTable)
+        Using command As New SQLiteCommand(strQuery, conn)
+            Dim adapter As New SQLiteDataAdapter(command)
+            Dim dataTable As New DataTable()
+            adapter.Fill(dataTable)
 
-                cboFlights.DataSource = dataTable
-                cboFlights.DisplayMember = "strFlightNumber"
-                cboFlights.ValueMember = "intFlightID"
+            cboFlights.DataSource = dataTable
+            cboFlights.DisplayMember = "strFlightNumber"
+            cboFlights.ValueMember = "intFlightID"
 
-            End Using
         End Using
     End Sub
 
@@ -37,22 +34,19 @@ Public Class frmCustomerAddFlight
 
         MessageBox.Show("Passenger Flight information added successfully.")
 
-        Using conn As New SQLiteConnection(connectionString)
-            conn.Open()
-            Dim strKeyQuery As String = "SELECT MAX(intPassengerFlights) + 1 FROM TPassengerFlights;"
-            Using command As New SQLiteCommand(strKeyQuery, conn)
-                Using reader As SQLiteDataReader = command.ExecuteReader()
-                    reader.Read()
-                    intNextPrimaryKey = reader.GetInt32(0)
-                End Using
+        Dim strKeyQuery As String = "SELECT MAX(intPassengerFlights) + 1 FROM TPassengerFlights;"
+        Using command As New SQLiteCommand(strKeyQuery, conn)
+            Using reader As SQLiteDataReader = command.ExecuteReader()
+                reader.Read()
+                intNextPrimaryKey = reader.GetInt32(0)
             End Using
-            Dim strInsertQuery As String =
+        End Using
+        Dim strInsertQuery As String =
             $"INSERT INTO TPassengerFlights VALUES
             ({intNextPrimaryKey}, {intCustomerID}, {intFlightID}, {strSeat});"
-            Using command As New SQLiteCommand(strInsertQuery, conn)
-                command.ExecuteNonQuery()
+        Using command As New SQLiteCommand(strInsertQuery, conn)
+            command.ExecuteNonQuery()
 
-            End Using
         End Using
     End Sub
 

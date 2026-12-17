@@ -2,21 +2,19 @@
 
 Public Class frmCustomerSelect
     Private Sub frmCustomerSelect_Load(sender As Object, e As EventArgs) Handles MyBase.Load
-        Using conn As New SQLiteConnection(connectionString)
-            conn.Open()
-            Dim strPassengerQuery As String =
-                "SELECT intPassengerID, strFirstName || ' ' || strLastName As strFullName
-                FROM TPassengers;"
-            Using command As New SQLiteCommand(strPassengerQuery, conn)
-                Dim adapter As New SQLiteDataAdapter(command)
-                Dim dataTable As New DataTable()
-                adapter.Fill(dataTable)
 
-                cboPassengers.DataSource = dataTable
-                cboPassengers.DisplayMember = "strFullName"
-                cboPassengers.ValueMember = "intPassengerID"
+        Dim strPassengerQuery As String =
+            "SELECT intPassengerID, strFirstName || ' ' || strLastName As strFullName
+            FROM TPassengers;"
+        Using command As New SQLiteCommand(strPassengerQuery, conn)
+            Dim adapter As New SQLiteDataAdapter(command)
+            Dim dataTable As New DataTable()
+            adapter.Fill(dataTable)
 
-            End Using
+            cboPassengers.DataSource = dataTable
+            cboPassengers.DisplayMember = "strFullName"
+            cboPassengers.ValueMember = "intPassengerID"
+
         End Using
     End Sub
 

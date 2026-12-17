@@ -12,9 +12,8 @@ Public Class frmAttendantAdd
         If strFirstName = "" Or strLastName = "" Or strEmployeeID = "" Or dtmDateOfHire = "" Or dtmDateOfTermination = "" Then
             MessageBox.Show("Please fill out all fields.")
         Else
-            Using conn As New SQLiteConnection(connectionString)
-                conn.Open()
-                Dim strPrimaryKeyQuery As String = "SELECT MAX(intAttendantID) + 1 FROM TAttendants;"
+
+            Dim strPrimaryKeyQuery As String = "SELECT MAX(intAttendantID) + 1 FROM TAttendants;"
                 Using command As New SQLiteCommand(strPrimaryKeyQuery, conn)
                     Using reader As SQLiteDataReader = command.ExecuteReader()
                         reader.Read()
@@ -30,7 +29,7 @@ Public Class frmAttendantAdd
                     command.ExecuteNonQuery()
 
                 End Using
-            End Using
+
 
             MessageBox.Show("Attendant added successfully.")
 

@@ -1,23 +1,20 @@
-﻿Imports System.Data.SQLite
+Imports System.Data.SQLite
 Imports System.IO
 
 Public Class frmCustomerAdd
     Private Sub frmCustomerAdd_Load(sender As Object, e As EventArgs) Handles MyBase.Load
-        Using conn As New SQLiteConnection(connectionString)
-            conn.Open()
-            Dim strQuery As String = "
+        Dim strQuery As String = "
             SELECT intStateID, strState
             FROM TStates;"
-            Using command As New SQLiteCommand(strQuery, conn)
-                Dim adapter As New SQLiteDataAdapter(command)
-                Dim dataTable As New DataTable()
-                adapter.Fill(dataTable)
+        Using command As New SQLiteCommand(strQuery, conn)
+            Dim adapter As New SQLiteDataAdapter(command)
+            Dim dataTable As New DataTable()
+            adapter.Fill(dataTable)
 
-                cboState.DataSource = dataTable
-                cboState.DisplayMember = "strState"
-                cboState.ValueMember = "intStateID"
+            cboState.DataSource = dataTable
+            cboState.DisplayMember = "strState"
+            cboState.ValueMember = "intStateID"
 
-            End Using
         End Using
     End Sub
 
@@ -43,25 +40,22 @@ Public Class frmCustomerAdd
 
         MessageBox.Show("Passenger information added successfully.")
 
-        Using conn As New SQLiteConnection(connectionString)
-            conn.Open()
-            Dim strKeyQuery As String = "SELECT MAX(intPassengerID) + 1 FROM TPassengers;"
-            Using command As New SQLiteCommand(strKeyQuery, conn)
-                Using reader As SQLiteDataReader = command.ExecuteReader()
-                    reader.Read()
-                    intNextPrimaryKey = reader.GetInt32(0)
-                End Using
+        Dim strKeyQuery As String = "SELECT MAX(intPassengerID) + 1 FROM TPassengers;"
+        Using command As New SQLiteCommand(strKeyQuery, conn)
+            Using reader As SQLiteDataReader = command.ExecuteReader()
+                reader.Read()
+                intNextPrimaryKey = reader.GetInt32(0)
             End Using
+        End Using
 
-            Dim strInsertQuery As String =
+        Dim strInsertQuery As String =
             $"INSERT INTO TPassengers VALUES
             ({intNextPrimaryKey}, '{strFirstName}', '{strLastName}', 
             '{strAddress}', '{strCity}', {intStateID}, '{strZipCode}', 
             '{strPhoneNumber}', '{strEmail}');"
-            Using command As New SQLiteCommand(strInsertQuery, conn)
-                command.ExecuteNonQuery()
+        Using command As New SQLiteCommand(strInsertQuery, conn)
+            command.ExecuteNonQuery()
 
-            End Using
         End Using
     End Sub
 

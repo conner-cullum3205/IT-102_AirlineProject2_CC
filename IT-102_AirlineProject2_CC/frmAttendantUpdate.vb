@@ -34,8 +34,8 @@ Public Class frmAttendantUpdate
         Dim strFirstName As String
         Dim strLastName As String
         Dim strEmployeeID As String
-        Dim dtmDateOfHire As DateTime
-        Dim dtmDateOfTermination As DateTime
+        Dim dtmDateOfHire As String
+        Dim dtmDateOfTermination As String
 
         strFirstName = txtFirstName.Text
         strLastName = txtLastName.Text

@@ -41,10 +41,10 @@ Public Class frmPilotShowFlights
                 Using reader As SQLiteDataReader = command.ExecuteReader()
                     While reader.Read()
                         Dim strFlightNumber As String = reader.GetString(0)
-                        Dim dtmFlightDate As DateTime = reader.GetDateTime(1)
-                        Dim dtmTimeOfDeparture As DateTime = reader.GetDateTime(2)
-                        Dim dtmTimeOfLanding As DateTime = reader.GetDateTime(3)
-                        lstFlights.Items.Add(strFlightNumber & " - " & dtmFlightDate.ToShortDateString() & " - " & dtmTimeOfDeparture.ToShortTimeString() & " - " & dtmTimeOfLanding.ToShortTimeString())
+                        Dim dtmFlightDate As String = reader.GetDateTime(1).ToShortDateString()
+                        Dim dtmTimeOfDeparture As String = reader.GetDateTime(2).ToShortTimeString()
+                        Dim dtmTimeOfLanding As String = reader.GetDateTime(3).ToShortTimeString()
+                        lstFlights.Items.Add(strFlightNumber & " - " & dtmFlightDate & " - " & dtmTimeOfDeparture & " - " & dtmTimeOfLanding)
 
                     End While
                 End Using

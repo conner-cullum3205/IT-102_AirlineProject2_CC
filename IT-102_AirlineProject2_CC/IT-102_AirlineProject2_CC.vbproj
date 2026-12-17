@@ -94,10 +94,34 @@
     <Import Include="System.Threading.Tasks" />
   </ItemGroup>
   <ItemGroup>
+    <Compile Include="frmAdminMainMenu.Designer.vb">
+      <DependentUpon>frmAdminMainMenu.vb</DependentUpon>
+    </Compile>
+    <Compile Include="frmAdminMainMenu.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmAttendantAdd.Designer.vb">
+      <DependentUpon>frmAttendantAdd.vb</DependentUpon>
+    </Compile>
+    <Compile Include="frmAttendantAdd.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmAttendantAddFlight.Designer.vb">
+      <DependentUpon>frmAttendantAddFlight.vb</DependentUpon>
+    </Compile>
+    <Compile Include="frmAttendantAddFlight.vb">
+      <SubType>Form</SubType>
+    </Compile>
     <Compile Include="frmAttendantMainMenu.Designer.vb">
       <DependentUpon>frmAttendantMainMenu.vb</DependentUpon>
     </Compile>
     <Compile Include="frmAttendantMainMenu.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmAttendantManagement.Designer.vb">
+      <DependentUpon>frmAttendantManagement.vb</DependentUpon>
+    </Compile>
+    <Compile Include="frmAttendantManagement.vb">
       <SubType>Form</SubType>
     </Compile>
     <Compile Include="frmAttendantSelect.Designer.vb">
@@ -167,10 +191,28 @@
     <Compile Include="frmOverallStatistics.vb">
       <SubType>Form</SubType>
     </Compile>
+    <Compile Include="frmPilotAdd.Designer.vb">
+      <DependentUpon>frmPilotAdd.vb</DependentUpon>
+    </Compile>
+    <Compile Include="frmPilotAdd.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmPilotAddFlight.Designer.vb">
+      <DependentUpon>frmPilotAddFlight.vb</DependentUpon>
+    </Compile>
+    <Compile Include="frmPilotAddFlight.vb">
+      <SubType>Form</SubType>
+    </Compile>
     <Compile Include="frmPilotMainMenu.Designer.vb">
       <DependentUpon>frmPilotMainMenu.vb</DependentUpon>
     </Compile>
     <Compile Include="frmPilotMainMenu.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmPilotManagement.Designer.vb">
+      <DependentUpon>frmPilotManagement.vb</DependentUpon>
+    </Compile>
+    <Compile Include="frmPilotManagement.vb">
       <SubType>Form</SubType>
     </Compile>
     <Compile Include="frmPilotSelect.Designer.vb">
@@ -210,8 +252,20 @@
     </Compile>
   </ItemGroup>
   <ItemGroup>
+    <EmbeddedResource Include="frmAdminMainMenu.resx">
+      <DependentUpon>frmAdminMainMenu.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frmAttendantAdd.resx">
+      <DependentUpon>frmAttendantAdd.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frmAttendantAddFlight.resx">
+      <DependentUpon>frmAttendantAddFlight.vb</DependentUpon>
+    </EmbeddedResource>
     <EmbeddedResource Include="frmAttendantMainMenu.resx">
       <DependentUpon>frmAttendantMainMenu.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frmAttendantManagement.resx">
+      <DependentUpon>frmAttendantManagement.vb</DependentUpon>
     </EmbeddedResource>
     <EmbeddedResource Include="frmAttendantSelect.resx">
       <DependentUpon>frmAttendantSelect.vb</DependentUpon>
@@ -246,8 +300,17 @@
     <EmbeddedResource Include="frmOverallStatistics.resx">
       <DependentUpon>frmOverallStatistics.vb</DependentUpon>
     </EmbeddedResource>
+    <EmbeddedResource Include="frmPilotAdd.resx">
+      <DependentUpon>frmPilotAdd.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frmPilotAddFlight.resx">
+      <DependentUpon>frmPilotAddFlight.vb</DependentUpon>
+    </EmbeddedResource>
     <EmbeddedResource Include="frmPilotMainMenu.resx">
       <DependentUpon>frmPilotMainMenu.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frmPilotManagement.resx">
+      <DependentUpon>frmPilotManagement.vb</DependentUpon>
     </EmbeddedResource>
     <EmbeddedResource Include="frmPilotSelect.resx">
       <DependentUpon>frmPilotSelect.vb</DependentUpon>

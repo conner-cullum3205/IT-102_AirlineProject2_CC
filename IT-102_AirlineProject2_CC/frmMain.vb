@@ -18,6 +18,8 @@
     End Sub
 
     Private Sub btnAdministration_Click(sender As Object, e As EventArgs) Handles btnAdministration.Click
+        Dim frmAdminMainMenu As New frmAdminMainMenu
+        frmAdminMainMenu.ShowDialog()
 
     End Sub
 

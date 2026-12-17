@@ -52,6 +52,7 @@ Public Class frmCustomerAdd
                     intNextPrimaryKey = reader.GetInt32(0)
                 End Using
             End Using
+
             Dim strInsertQuery As String =
             $"INSERT INTO TPassengers VALUES
             ({intNextPrimaryKey}, '{strFirstName}', '{strLastName}', 

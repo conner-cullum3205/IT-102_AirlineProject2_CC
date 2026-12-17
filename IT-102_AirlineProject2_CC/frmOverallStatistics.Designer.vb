@@ -30,6 +30,7 @@ Partial Class frmOverallStatistics
         Me.Label3 = New System.Windows.Forms.Label()
         Me.lstPilotStats = New System.Windows.Forms.ListBox()
         Me.lstAttendantStats = New System.Windows.Forms.ListBox()
+        Me.btnExit = New System.Windows.Forms.Button()
         Me.SuspendLayout()
         '
         'lblTotalNumCustomers
@@ -101,11 +102,21 @@ Partial Class frmOverallStatistics
         Me.lstAttendantStats.Size = New System.Drawing.Size(283, 100)
         Me.lstAttendantStats.TabIndex = 7
         '
+        'btnExit
+        '
+        Me.btnExit.Location = New System.Drawing.Point(386, 332)
+        Me.btnExit.Name = "btnExit"
+        Me.btnExit.Size = New System.Drawing.Size(111, 56)
+        Me.btnExit.TabIndex = 8
+        Me.btnExit.Text = "Exit"
+        Me.btnExit.UseVisualStyleBackColor = True
+        '
         'frmOverallStatistics
         '
         Me.AutoScaleDimensions = New System.Drawing.SizeF(8.0!, 16.0!)
         Me.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font
-        Me.ClientSize = New System.Drawing.Size(392, 428)
+        Me.ClientSize = New System.Drawing.Size(544, 428)
+        Me.Controls.Add(Me.btnExit)
         Me.Controls.Add(Me.lstAttendantStats)
         Me.Controls.Add(Me.lstPilotStats)
         Me.Controls.Add(Me.Label3)
@@ -129,4 +140,5 @@ Partial Class frmOverallStatistics
     Friend WithEvents Label3 As Label
     Friend WithEvents lstPilotStats As ListBox
     Friend WithEvents lstAttendantStats As ListBox
+    Friend WithEvents btnExit As Button
 End Class
